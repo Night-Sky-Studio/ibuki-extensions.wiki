@@ -16,7 +16,7 @@ Extensions are a way to add your Booru to Ibuki booru browser.
 The main purpose of an extension is to connect to some REST API and provide a way to search for images and get their metadata. But, of course, you can even create a crawler-like extension that will parse naked HTML.
 
 ## Extension lifecycle
-When your extension is added to Ibuki, it will be loaded, saved to special directory and initialized. Initialization is basically a call to `eval()` like a JavaScript console. Every single extension in ran in a separate context, so you can't access other extensions' variables, but you can access Ibuki's API, which is described in [API](API.md).
+When your extension is added to Ibuki, it will be loaded, saved to special directory and initialized. Initialization is basically a call to `eval()` like a JavaScript console. Every single extension in ran in a separate context, so you can't access other extensions' variables, but you can access Ibuki's API, which is described in [Type reference](Type reference).
 
 Before extension is added to Ibuki, it runs a quick check on whether the extension contains any `eval()` or `sendMessage()` function calls. If there are any, the extension simply won't load as I personally deem these functions not required for the extension developer to be used. If you think that you need to use these functions, please, open an issue and explain why.
 
@@ -70,16 +70,16 @@ To make a minimal working extension you only need to have the following things:
         icon: "https://danbooru.donmai.us/packs/static/images/danbooru-logo-128x128-ea111b6658173e847734.png"
     }
     ```
-    More at [API#extension](API.md#extension).
+    More at [Type reference#extension](Type reference#extension).
 
 2. `GetPosts()` function
 
-    This function will take some parameters, the fetch data from the booru API and return a stringified result of an array of [posts](API.md#post).
+    This function will take some parameters, the fetch data from the booru API and return a stringified result of an array of [posts](Type reference#Post).
 
     #### TODO
     The stringification is technically not required and is only used as a precaution to avoid poorly escaped characters. Needs more testing, probably in future it would be possible to return pure JavaScript objects.
 
-    More at [API#getposts](API.md#getposts).
+    More at [API#GetPosts](API#GetPosts).
 
 ## Testing
 To test your extension you need to run the `compiler`. It's basically a suite of tests based on Node.js Mocha library. To run the tests, you need to run the following command:
