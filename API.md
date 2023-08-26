@@ -1,4 +1,4 @@
-# Type reference (WIP)
+# API (WIP)
 
 This section of the Wiki is work in progress. Information may be incorrect, incomplete or a subject to change.
 
