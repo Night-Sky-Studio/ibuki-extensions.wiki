@@ -70,7 +70,7 @@ To make a minimal working extension you only need to have the following things:
         icon: "https://danbooru.donmai.us/packs/static/images/danbooru-logo-128x128-ea111b6658173e847734.png"
     }
     ```
-    More at [Type reference#extension](Type reference#extension).
+    More at [Type reference#extension](Type-reference#extension).
 
 2. `GetPosts()` function
 
