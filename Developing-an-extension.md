@@ -16,7 +16,7 @@ Extensions are a way to add your Booru to Ibuki booru browser.
 The main purpose of an extension is to connect to some REST API and provide a way to search for images and get their metadata. But, of course, you can even create a crawler-like extension that will parse naked HTML.
 
 ## Extension lifecycle
-When your extension is added to Ibuki, it will be loaded, saved to special directory, and initialized. Initialization is basically a call to `eval()` like a JavaScript console. Every single extension in ran in a separate context, so you can't access other extensions' variables, but you can access Ibuki's API, which is described in [Type reference](Type-reference).
+When your extension is added to Ibuki, it will be loaded, saved to special directory, and initialized. Initialization is basically a call to `eval()` like a JavaScript console. Every single extension in ran in a separate context, so you can't access other extensions' variables, but you can access Ibuki's API, which is described in [API](API).
 
 Before extension is added to Ibuki, it runs a quick check on whether the extension contains any `eval()` or `sendMessage()` function calls. If there are any, the extension simply won't load as I personally deem these functions not required for the extension developer to be used. If you think that you need to use these functions, please, open an issue and explain why.
 
