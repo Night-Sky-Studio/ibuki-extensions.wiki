@@ -74,7 +74,7 @@ To make a minimal working extension you only need to have the following things:
 
 2. `GetPosts()` function
 
-    This function will take some parameters, the fetch data from the booru API and return a stringified result of an array of [posts](Type reference#Post).
+    This function will take some parameters, the fetch data from the booru API and return a stringified result of an array of [posts](Type-reference#Post).
 
     #### TODO
     The stringification is technically not required and is only used as a precaution to avoid poorly escaped characters. Needs more testing, probably in future it would be possible to return pure JavaScript objects.
